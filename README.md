@@ -19,9 +19,9 @@ Converting original images from RGB colors to grayscale to use them in edge proc
 Designing a filter matrix (Kernel) to clarify edges and applying the results using cv2.filter2D.
 
 ## How to Run and Use
-1- Open the .ipynb file in Google Colab environment.
-2- Make sure to upload two images to your Google Drive account.
-3- Run the Drive integration cell and read the paths correctly:
+* Open the .ipynb file in Google Colab environment.
+* Make sure to upload two images to your Google Drive account.
+* Run the Drive integration cell and read the paths correctly.
 
 ## Tools and Technologies
 * Python 3
